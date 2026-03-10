@@ -1,0 +1,42 @@
+{
+  "name": "tetris-name-gif",
+  "version": "1.0.0",
+  "description": "Generate stunning animated GIFs of Tetris blocks falling and assembling to spell your name",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "tetris-name-gif": "./bin/tetris-name-gif.js"
+  },
+  "scripts": {
+    "start": "node bin/tetris-name-gif.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage --forceExit",
+    "generate": "node bin/tetris-name-gif.js --name HECTOR --output demo/hector-tetris.gif --theme neon"
+  },
+  "keywords": [
+    "tetris",
+    "gif",
+    "animation",
+    "cli",
+    "pixel-art",
+    "name-generator",
+    "ascii-art"
+  ],
+  "author": "htekdev",
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "commander": "^13.1.0",
+    "gif-encoder-2": "^1.0.5"
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "transform": {},
+    "extensionsToTreatAsEsm": [],
+    "testMatch": [
+      "**/test/**/*.test.js"
+    ]
+  }
+}
